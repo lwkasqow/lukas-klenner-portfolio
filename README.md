@@ -197,11 +197,13 @@ deshalb harmlose 404-Meldungen in der Browser-Konsole. Vercel baut unter Linux, 
 
 ## Messwerte
 
-Lighthouse 13, mobil, lokal gegen den statischen Export (`npm start`), 28.11.2026:
+Lighthouse 13, mobil (simuliertes langsames 4G), gegen die Live-Seite https://lukas-klenner.de, 29.11.2026:
 
-| Seite | Performance | Barrierefreiheit | Best Practices | SEO |
-|---|---|---|---|---|
-| Startseite | 98 | 100 | 100 | 100 |
-| Projektseite | 100 | 100 | 100 | 100 |
-| Impressum | 100 | 100 | 100 | 100 |
-| Datenschutz | 100 | 100 | 100 | 100 |
+| Seite | Performance | Barrierefreiheit | Best Practices | SEO | LCP |
+|---|---|---|---|---|---|
+| Startseite | 100 | 100 | 100 | 100 | 1,9 s |
+| Projektseite | 100 | 100 | 100 | 100 | 0,8 s |
+| Impressum | 99 | 100 | 100 | 100 | 0,8 s |
+| Datenschutz | 100 | 100 | 100 | 100 | 0,8 s |
+
+Keine Fehler in der Browser-Konsole, kein Layout-Springen (CLS 0).
