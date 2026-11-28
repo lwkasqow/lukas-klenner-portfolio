@@ -37,6 +37,9 @@ npm ci
 npm run dev          # Entwicklung mit Live-Neuladen: http://localhost:3000
 ```
 
+Optional für die Anschrift im Impressum (sonst steht dort lokal ein Platzhalter): eine Datei `.env.local` mit
+`IMPRESSUM_ANSCHRIFT="Straße 1; 12345 Ort"`. Sie ist über `.gitignore` vom Repo ausgeschlossen.
+
 | Befehl | Was er tut |
 |---|---|
 | `npm run dev` | Entwicklungsserver. Zeigt auch Projekte mit `draft: true`. |
@@ -121,7 +124,8 @@ Bilder laden erst, wenn sie ins Bild scrollen.
 ## Persönliche Angaben ändern
 
 Alles außer den Projekten steht in [`src/site.config.ts`](src/site.config.ts): Name, Rolle, Texte der Startseite,
-Tech-Stack, E-Mail-Adresse und Anschrift für Impressum und Datenschutz.
+Tech-Stack und E-Mail-Adresse für Impressum und Datenschutz. Einzige Ausnahme ist die Anschrift, siehe
+[Impressum und Datenschutz](#impressum-und-datenschutz).
 
 ## Projektstruktur
 
@@ -147,7 +151,7 @@ src/
 └── lib/
     ├── projects.ts        Liest und prüft die Markdown-Dateien, wandelt sie in HTML um
     ├── images.ts          Bildgrößen und srcset an einer Stelle
-    └── legal.ts           Anschrift fürs Impressum, verhindert Livegang ohne Anschrift
+    └── legal.ts           Anschrift fürs Impressum aus IMPRESSUM_ANSCHRIFT, verhindert Livegang ohne Anschrift
 ```
 
 `AGENTS.md` legt `create-next-app` an. Die Datei weist KI-Assistenten wie Claude Code auf die zur installierten
@@ -180,9 +184,13 @@ deshalb harmlose 404-Meldungen in der Browser-Konsole. Vercel baut unter Linux, 
 
 ## Impressum und Datenschutz
 
-- **Impressum** nach § 18 Abs. 1 MStV: Name, Anschrift (c/o-Adresse eines Impressum-Service) und E-Mail.
-  Solange in `src/site.config.ts` keine Anschrift steht, bricht der Produktions-Build auf Vercel ab
-  (`src/lib/legal.ts`). Lokal und in Vorschau-Deployments erscheint ein Platzhalter.
+- **Impressum** nach § 18 Abs. 1 MStV: Name, Anschrift und E-Mail.
+- **Die Anschrift steht nicht im Repo**, sondern in der Vercel-Umgebungsvariable `IMPRESSUM_ANSCHRIFT`
+  (Project → Settings → Environment Variables, Umgebung „Production“), Zeilen durch `;` getrennt, zum Beispiel
+  `Musterstraße 1; 12345 Musterstadt`. So bleibt sie aus dem Git-Verlauf, auch wenn das Repo öffentlich ist.
+  Nach einer Änderung in Vercel unter Deployments das letzte Deployment mit „Redeploy“ neu bauen.
+- Fehlt die Variable, bricht der Produktions-Build auf Vercel ab (`src/lib/legal.ts`). Lokal und in
+  Vorschau-Deployments erscheint ein Platzhalter.
 - **Datenschutzerklärung** beschreibt nur, was die Seite wirklich tut: Auslieferung über Vercel und E-Mail über die
   Weiterleitung. Wer etwas ergänzt, das Daten verarbeitet (Formular, Analyse, eingebettete Videos, externe
   Schriften, ein anderer Hoster), muss `src/app/datenschutz/page.tsx` mit anpassen.

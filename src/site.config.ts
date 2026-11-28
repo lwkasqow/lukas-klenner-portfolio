@@ -27,12 +27,9 @@ export const site = {
     { group: "Qualität", items: ["Lighthouse", "Technische SEO", "Strukturierte Daten", "Barrierefreiheit"] },
   ],
 
-  // Angaben für Impressum und Datenschutz.
+  // Angaben für Impressum und Datenschutz. Die Anschrift steht bewusst nicht hier, sondern in der
+  // Umgebungsvariable IMPRESSUM_ANSCHRIFT (siehe src/lib/legal.ts).
   legal: {
     email: "kontakt@lukas-klenner.de",
-    // Anschrift über den Impressum-Service, eine Zeile pro Eintrag, z. B.
-    // ["c/o Beispiel-Service GmbH", "Musterstraße 1", "12345 Musterstadt"].
-    // Solange die Liste leer ist, bricht das Deployment für die Produktion ab (siehe src/lib/legal.ts).
-    address: [] as string[],
   },
 };
