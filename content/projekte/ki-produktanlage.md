@@ -13,7 +13,7 @@ stack:
 tags: [n8n, Anthropic API, Shopify Admin API, GraphQL]
 cover: /projekte/ki-produktanlage/workflow-pruefung.webp
 coverAlt: Zweiter Teil des n8n-Workflows mit Korrektur, zweiter Prüfung, Geschäftsregeln und den Wegen zu Shopify oder zur manuellen Prüfung
-order: 3
+order: 2
 ---
 
 ## Worum es geht
