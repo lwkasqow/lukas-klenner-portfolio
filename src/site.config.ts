@@ -34,9 +34,11 @@ export const site = {
         { label: "Automatisierung", text: "n8n (Workflows selbst aufgebaut), Shopify Admin" },
         { label: "Inhalte & Betrieb", text: "WordPress mit ACF, WPCode und Rank Math, Coolify, Cloudflare, GitHub" },
         {
-          label: "Prüfung",
-          text: "Lighthouse und PageSpeed Insights, Search Console, Rich-Results-Test, VPN-Tests je Region",
+          label: "SEO-Daten",
+          labelNote: "per MCP an Claude angebunden",
+          text: "DataForSEO für Keywords, Rankings, Backlinks und Sichtbarkeit in KI-Suchen, Google Search Console, Google Analytics",
         },
+        { label: "Prüfung", text: "Lighthouse und PageSpeed Insights, Rich-Results-Test, VPN-Tests je Region" },
       ],
     },
     {
@@ -48,7 +50,7 @@ export const site = {
         { text: "REST- und GraphQL-APIs (u. a. Shopify Admin API), strukturierte Daten (Schema.org)" },
       ],
     },
-  ] as { title: string; note?: string; rows: { label?: string; text: string }[] }[],
+  ] as { title: string; note?: string; rows: { label?: string; labelNote?: string; text: string }[] }[],
 
   contact: {
     location: "Ich wohne in der Nähe von Kamp-Lintfort und arbeite gern vor Ort.",

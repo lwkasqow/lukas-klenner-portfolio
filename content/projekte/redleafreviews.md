@@ -40,8 +40,12 @@ solche Aufgaben reizen mich.
 - **Plugin für KI-gestützte Redaktion.** Ein eigenes WordPress-Plugin gibt einem KI-Assistenten über die Abilities API
   und einen MCP-Adapter genau definierte Rechte: lesen, Entwürfe anlegen, Überarbeitungs-Kopien bearbeiten.
   Veröffentlichen und Löschen sind gesperrt. Übernommen wird nur von mir, mit Diff, Sicherung und „Rückgängig“.
-- **Technische SEO.** Strukturierte Daten über Rank Math, Arbeit an Core Web Vitals und DOM-Größe, Monitoring über
-  Search Console und PageSpeed Insights.
+- **Technische SEO.** Strukturierte Daten über Rank Math, Arbeit an Core Web Vitals und DOM-Größe.
+- **Recherche und Monitoring mit Daten.** DataForSEO, Search Console und Google Analytics sind per MCP an Claude
+  angebunden. Jede Recherche für neue Inhalte startet dort, nicht beim Bauchgefühl, und die Entwicklung der Seite
+  verfolge ich fast täglich.
+- **Belegbare Angaben.** Lizenzen, Bonus- und Auszahlungsbedingungen der Anbieter prüfe ich gegen deren eigene
+  Bedingungen und die offiziellen Register. Was sich nicht belegen lässt, steht nicht auf der Seite.
 - **Datenseite.** Für einen vierteljährlichen Bericht zu Auszahlungsbedingungen habe ich die Bedingungen von
   19 Anbietern einzeln geprüft und als Tabelle sowie als CSV unter CC BY 4.0 veröffentlicht.
 

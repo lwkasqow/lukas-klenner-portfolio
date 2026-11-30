@@ -65,7 +65,12 @@ export default function HomePage() {
               <ul className="mt-3 divide-y divide-line border-y border-line">
                 {group.rows.map((row) => (
                   <li key={row.text} className="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]">
-                    {row.label && <span className="text-sm text-muted sm:text-base">{row.label}</span>}
+                    {row.label && (
+                      <span className="text-sm text-muted sm:text-base">
+                        {row.label}
+                        {row.labelNote && <span className="block text-xs leading-snug">({row.labelNote})</span>}
+                      </span>
+                    )}
                     <span className={row.label ? undefined : "sm:col-span-2"}>{row.text}</span>
                   </li>
                 ))}
