@@ -7,6 +7,9 @@ stack: [WordPress, PHP, ACF, WPCode, Rank Math, Cloudflare Workers, JavaScript]
 tags: [WordPress, PHP, Cloudflare Workers, technische SEO]
 live: https://redleafreviews.com
 liveNote: Die Seite richtet sich an Erwachsene in Kanada. Von Deutschland aus sehen Sie die allgemeine kanadische Fassung.
+# Auf allen Bildern sind Casino- und Betreibernamen unscharf gemacht (keine Werbung für einzelne Anbieter).
+cover: /projekte/redleafreviews/cover.webp
+coverAlt: Seitenkopf von redleafreviews.com mit Hauptmenü, Sprungnavigation und Überschrift; Casino-Namen unkenntlich gemacht
 order: 2
 ---
 
@@ -42,6 +45,8 @@ solche Aufgaben reizen mich.
 - **Datenseite.** Für einen vierteljährlichen Bericht zu Auszahlungsbedingungen habe ich die Bedingungen von
   19 Anbietern einzeln geprüft und als Tabelle sowie als CSV unter CC BY 4.0 veröffentlicht.
 
+![Vergleichstabelle mit Spalten für Lizenz, Bearbeitungszeit, Wochenenden, Überweisungsdauer, Mindestbetrag, Limits und Quelle; darüber die Sprungnavigation](/projekte/redleafreviews/tabelle.webp "Die Vergleichstabelle kommt aus ACF-Feldern, die Sprungnavigation darüber aus einem eigenen Shortcode. Casino- und Betreibernamen sind hier unkenntlich gemacht.")
+
 ## Entscheidungen
 
 - **Gesperrte Inhalte serverseitig entfernen.** Was in einer Provinz nicht erlaubt ist, entfernt der Worker, bevor
@@ -51,6 +56,8 @@ solche Aufgaben reizen mich.
   Angebot ist weniger schlimm als ein Regelverstoß.
 - **Die KI schreibt, aber veröffentlicht nicht.** Sie arbeitet nur auf Kopien, die letzte Kontrolle liegt bei mir.
   Das ist langsamer, verhindert aber Fehler auf Live-Seiten, die bei einem Thema mit Geld und Recht teuer werden.
+
+![Auszahlungsrechner mit Auswahl von Casino, Zahlungsart und Zeitpunkt; darunter die Schritte vom Antrag bis zur Auszahlung](/projekte/redleafreviews/rechner.webp "Der Auszahlungsrechner liest die veröffentlichten Bearbeitungszeiten aus denselben Datenfeldern wie die Tabelle.")
 
 ## Ergebnis
 

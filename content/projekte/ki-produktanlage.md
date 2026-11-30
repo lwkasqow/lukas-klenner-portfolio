@@ -11,6 +11,8 @@ stack:
   - Google Sheets
   - JavaScript
 tags: [n8n, Anthropic API, Shopify Admin API, GraphQL]
+cover: /projekte/ki-produktanlage/workflow-pruefung.webp
+coverAlt: Zweiter Teil des n8n-Workflows mit Korrektur, zweiter Prüfung, Geschäftsregeln und den Wegen zu Shopify oder zur manuellen Prüfung
 order: 3
 ---
 
@@ -42,6 +44,10 @@ führt das zu Retouren. Schnell allein reicht also nicht, jede Aussage muss bele
 - **Review-Dashboard:** Produkte zur Freigabe zeigt eine schlichte Seite direkt aus n8n an. Die beanstandete Stelle
   ist dort gelb markiert, Freigeben und Ablehnen gehen mit einem Klick.
 
+![Erster Teil des n8n-Workflows: Auslöser, Tabelle, Text auf Deutsch, Übersetzung, Zusammenführen und Qualitätsprüfung](/projekte/ki-produktanlage/workflow-texte.webp "Der erste Teil des Workflows in n8n: Tabelle lesen, deutschen Text schreiben, übersetzen, zur Faktenprüfung. Den zweiten Teil zeigt das Bild oben.")
+
+![Review-Dashboard mit einem Produktentwurf, der manuell geprüft werden muss; die unbelegte Aussage ist im deutschen Text gelb markiert](/projekte/ki-produktanlage/dashboard.webp "Das Review-Dashboard: warum das Produkt zum Menschen geht, welche Aussage keinen Beleg hat, und die Stelle gelb im Text.")
+
 ## Entscheidungen
 
 - **Die Prüfung belegt jede Aussage, statt Fehler zu suchen.** Die erste Version sollte das Modell selbst Fehler
@@ -64,6 +70,8 @@ führt das zu Retouren. Schnell allein reicht also nicht, jede Aussage muss bele
   weil es meine Testdaten waren. In einem Unternehmen entscheiden das die Fachbereiche, nicht wer den Workflow baut.
 - **Keine KI-Produktfotos.** Neue Ansichten aus einem Foto zu erzeugen, hieße, nicht sichtbare Details zu erfinden.
   Das wäre genau der Fehler, den die Textprüfung verhindern soll.
+
+![Produktentwurf „Aktentasche Konrad“ in der Shopify-Verwaltung mit Beschreibung, unkenntlich gemachtem Foto und Tags, Status Entwurf, nirgendwo veröffentlicht](/projekte/ki-produktanlage/shopify-entwurf.webp "Das Ergebnis in Shopify: ein Entwurf mit Text, Bild und Tags, nirgendwo veröffentlicht. Veröffentlichen muss ein Mensch. Das Produktfoto ist hier unkenntlich gemacht.")
 
 ## Ergebnis
 
