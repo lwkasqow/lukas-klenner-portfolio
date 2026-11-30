@@ -44,8 +44,8 @@ solche Aufgaben reizen mich.
 - **Recherche und Monitoring mit Daten.** DataForSEO, Search Console und Google Analytics sind per MCP an Claude
   angebunden. Jede Recherche für neue Inhalte startet dort, nicht beim Bauchgefühl, und die Entwicklung der Seite
   verfolge ich fast täglich.
-- **Belegbare Angaben.** Lizenzen, Bonus- und Auszahlungsbedingungen der Anbieter prüfe ich gegen deren eigene
-  Bedingungen und die offiziellen Register. Was sich nicht belegen lässt, steht nicht auf der Seite.
+- **Belegbare Angaben.** Lizenzen und Auszahlungsbedingungen der Anbieter prüfe ich gegen deren eigene Bedingungen
+  und die offiziellen Register. Was sich nicht belegen lässt, steht nicht auf der Seite.
 - **Datenseite.** Für einen vierteljährlichen Bericht zu Auszahlungsbedingungen habe ich die Bedingungen von
   19 Anbietern einzeln geprüft und als Tabelle sowie als CSV unter CC BY 4.0 veröffentlicht.
 
@@ -60,6 +60,9 @@ solche Aufgaben reizen mich.
   Angebot ist weniger schlimm als ein Regelverstoß.
 - **Die KI schreibt, aber veröffentlicht nicht.** Sie arbeitet nur auf Kopien, die letzte Kontrolle liegt bei mir.
   Das ist langsamer, verhindert aber Fehler auf Live-Seiten, die bei einem Thema mit Geld und Recht teuer werden.
+- **Offenlegen statt verschweigen.** Die Seite finanziert sich über Provisionen der Anbieter. Das steht oben auf der
+  Seite, nicht im Kleingedruckten. Jede Angabe zu Lizenz oder Auszahlung verlinkt auf die Quelle und trägt das Datum
+  der letzten Prüfung.
 
 ![Auszahlungsrechner mit Auswahl von Casino, Zahlungsart und Zeitpunkt; darunter die Schritte vom Antrag bis zur Auszahlung](/projekte/redleafreviews/rechner.webp "Der Auszahlungsrechner liest die veröffentlichten Bearbeitungszeiten aus denselben Datenfeldern wie die Tabelle.")
 
