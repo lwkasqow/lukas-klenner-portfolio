@@ -82,13 +82,14 @@ Die Original-PNGs gehören nicht ins Repo.
 title: Mein Projekt
 summary: Ein bis zwei Sätze, worum es geht. Erscheint auf der Startseite und als Beschreibung für Suchmaschinen.
 year: 2027
-role: Entwicklung und Deployment
+role: Konzept, Umsetzung mit Claude Code und Deployment
 stack: [Next.js, TypeScript, Payload CMS]
+tags: [Next.js, Payload CMS]
 live: https://mein-projekt.lukas-klenner.de
 repo: https://github.com/lwkasqow/mein-projekt
 cover: /projekte/mein-projekt/cover.webp
 coverAlt: Startseite von Mein Projekt mit …
-order: 2
+order: 4
 draft: true
 ---
 
@@ -103,13 +104,19 @@ Fließtext in Markdown: **fett**, Listen, Links, `Code`.
 |---|---|---|
 | `title` | ja | Projektname, Überschrift der Detailseite |
 | `summary` | ja | Kurzbeschreibung für Startseite und Suchmaschinen |
-| `year` | ja | Jahr als Zahl |
-| `stack` | ja | Liste der Technologien; die ersten vier stehen auf der Startseite |
-| `cover`, `coverAlt` | ja | Titelbild und dessen Beschreibung für Screenreader |
-| `role` | nein | Was du gemacht hast |
+| `year` | ja | Jahr als Zahl (`2026`) oder Text mit Jahreszahl (`seit 2026`) |
+| `stack` | ja | Liste der Technologien für die Detailseite. Einträge mit Komma in Klammern in Anführungszeichen setzen |
+| `tags` | nein | Stichworte auf der Projektkarte; ohne Angabe die ersten vier aus `stack` |
+| `role` | nein | Deine Rolle im Projekt |
 | `live`, `repo` | nein | Links (nur `https://`); ohne Angabe entfällt der Knopf |
+| `liveNote` | nein | Kurzer Hinweis unter dem Live-Knopf |
+| `cover`, `coverAlt` | nein | Titelbild und dessen Beschreibung für Screenreader. Ohne Bild zeigt die Karte eine Textfläche mit dem Titel |
 | `order` | nein | Reihenfolge auf der Startseite, kleinste Zahl zuerst (Standard 100) |
 | `draft` | nein | `true` = nur lokal mit `npm run dev` sichtbar |
+
+Gliederung der Projektseiten: „Worum es geht“, „Was gebaut wurde“, „Entscheidungen“, „Ergebnis“, „Arbeitsweise“,
+„Links“. Anrede auf der ganzen Seite: du. Den Code schreibt Claude Code; Formulierungen wie „entwickelt“ nur mit
+diesem Zusammenhang.
 
 Ein Bild allein in einer Zeile wird zur Abbildung mit Bildunterschrift (Text in Anführungszeichen).
 Bilder laden erst, wenn sie ins Bild scrollen.
@@ -123,8 +130,8 @@ Bilder laden erst, wenn sie ins Bild scrollen.
 
 ## Persönliche Angaben ändern
 
-Alles außer den Projekten steht in [`src/site.config.ts`](src/site.config.ts): Name, Rolle, Texte der Startseite,
-Tech-Stack und E-Mail-Adresse für Impressum und Datenschutz. Einzige Ausnahme ist die Anschrift, siehe
+Alles außer den Projekten steht in [`src/site.config.ts`](src/site.config.ts): Name, Rolle, Meta-Titel und
+-Beschreibung, Texte der Startseite, „Womit ich arbeite“, Kontakt und E-Mail-Adresse für Impressum und Datenschutz. Einzige Ausnahme ist die Anschrift, siehe
 [Impressum und Datenschutz](#impressum-und-datenschutz).
 
 ## Projektstruktur
@@ -137,7 +144,7 @@ src/
 ├── site.config.ts         Persönliche Angaben und Texte der Startseite
 ├── app/
 │   ├── layout.tsx         Grundgerüst: Schrift, Kopf, Fuß, Metadaten
-│   ├── page.tsx           Startseite: Einstieg, Projekte, Über mich, Tech-Stack
+│   ├── page.tsx           Startseite: Einstieg, Projekte, Über mich, Womit ich arbeite, Kontakt
 │   ├── projekte/[slug]/   Detailseite, wird für jede Markdown-Datei einmal erzeugt
 │   ├── impressum/         Impressum
 │   ├── datenschutz/       Datenschutzerklärung
