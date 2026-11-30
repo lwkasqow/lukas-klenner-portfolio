@@ -5,7 +5,7 @@ year: 2026
 role: Konzept, Umsetzung mit Claude Code und Deployment
 stack: [Next.js, TypeScript, Tailwind CSS, Payload CMS, PostgreSQL, Docker, Coolify]
 live: https://wohnhaus-demo.lukas-klenner.de
-# repo: https://github.com/lwkasqow/artdesign-demo   ← Raute entfernen, sobald das Repo öffentlich ist
+repo: https://github.com/lwkasqow/artdesign-demo
 cover: /projekte/wohnhaus-niederrhein/cover.webp
 coverAlt: Aktionsseite „Winter-Sale“ mit Überschrift, Aktionszeitraum und gezeichnetem Sofa
 order: 1
@@ -58,3 +58,4 @@ Datenbank.
 ## Links
 
 - Live-Demo: [wohnhaus-demo.lukas-klenner.de](https://wohnhaus-demo.lukas-klenner.de)
+- Code und README: [github.com/lwkasqow/artdesign-demo](https://github.com/lwkasqow/artdesign-demo)
