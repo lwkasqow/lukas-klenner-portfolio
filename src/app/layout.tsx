@@ -12,7 +12,7 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist" });
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} – ${site.role}`,
+    default: site.metaTitle,
     template: `%s – ${site.name}`,
   },
   description: site.description,

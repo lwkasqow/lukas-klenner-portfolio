@@ -25,7 +25,10 @@ export async function generateMetadata({ params }: PageProps<"/projekte/[slug]">
       title: project.title,
       description: project.summary,
       url: `/projekte/${project.slug}`,
-      images: [{ url: project.cover, width: IMAGE_WIDTH, height: IMAGE_HEIGHT, alt: project.coverAlt }],
+      // Ohne Titelbild greift das allgemeine Vorschaubild (src/app/opengraph-image.png).
+      images: project.cover
+        ? [{ url: project.cover.src, width: IMAGE_WIDTH, height: IMAGE_HEIGHT, alt: project.cover.alt }]
+        : ["/opengraph-image.png"],
     },
   };
 }
@@ -71,8 +74,11 @@ export default async function ProjectPage({ params }: PageProps<"/projekte/[slug
           )}
         </div>
       )}
+      {project.live && project.liveNote && <p className="mt-3 text-sm text-muted">{project.liveNote}</p>}
 
-      <ProjectImage src={project.cover} alt={project.coverAlt} priority className="mt-10" />
+      {project.cover && (
+        <ProjectImage src={project.cover.src} alt={project.cover.alt} priority className="mt-10" />
+      )}
 
       {/* Das HTML stammt aus der eigenen Markdown-Datei im Repo, nicht von Besucher:innen. */}
       <div className="prose mt-10" dangerouslySetInnerHTML={{ __html: project.html }} />

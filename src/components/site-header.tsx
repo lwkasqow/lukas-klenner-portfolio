@@ -8,7 +8,7 @@ export function SiteHeader() {
         {site.name}
       </Link>
       <nav aria-label="Hauptnavigation">
-        <ul className="flex gap-5 text-sm text-muted">
+        <ul className="flex gap-4 text-sm text-muted sm:gap-5">
           <li>
             <Link href="/#projekte" className="inline-block py-2 hover:text-fg">
               Projekte
@@ -17,6 +17,11 @@ export function SiteHeader() {
           <li>
             <Link href="/#ueber-mich" className="inline-block py-2 hover:text-fg">
               Über mich
+            </Link>
+          </li>
+          <li>
+            <Link href="/#kontakt" className="inline-block py-2 hover:text-fg">
+              Kontakt
             </Link>
           </li>
         </ul>

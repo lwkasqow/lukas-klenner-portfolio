@@ -2,7 +2,7 @@
 title: Wohnhaus Niederrhein (Demo)
 summary: Aktionsseiten für einen erfundenen Möbelhändler. Die Redaktion stellt sie im Payload CMS aus fertigen Blöcken zusammen; dazu eine Migration aus WordPress und ein eigener Server mit Coolify.
 year: 2026
-role: Konzept, Entwicklung und Deployment
+role: Konzept, Umsetzung mit Claude Code und Deployment
 stack: [Next.js, TypeScript, Tailwind CSS, Payload CMS, PostgreSQL, Docker, Coolify]
 live: https://wohnhaus-demo.lukas-klenner.de
 # repo: https://github.com/lwkasqow/artdesign-demo   ← Raute entfernen, sobald das Repo öffentlich ist
@@ -13,11 +13,11 @@ order: 1
 
 ## Worum es geht
 
-Eine Arbeitsprobe für meine Bewerbung als Fullstack-Entwickler. Ein erfundener Möbelhändler mit drei Filialen am
+Eine Arbeitsprobe für eine Bewerbung, umgesetzt mit Claude Code. Ein erfundener Möbelhändler mit drei Filialen am
 Niederrhein braucht Aktionsseiten, die die Redaktion ohne Entwickler anlegt: Angebote auswählen, Zeitraum festlegen,
 veröffentlichen. Firma, Produkte und Preise sind ausgedacht, deshalb ist die Seite für Suchmaschinen gesperrt.
 
-## Was ich gebaut habe
+## Was gebaut wurde
 
 - **Aktionsseiten aus fünf Blöcken** (Hero, Angebotsraster, Countdown, Filialfinder, FAQ), mit Entwürfen und
   Live-Vorschau im CMS. Beendete Aktionen bleiben erreichbar, zeigen einen Hinweis und verschwinden aus der Sitemap.
@@ -44,11 +44,17 @@ veröffentlichen. Firma, Produkte und Preise sind ausgedacht, deshalb ist die Se
 ## Ergebnis
 
 Lighthouse mobil (PageSpeed Insights): 99–100 bei Performance, 100 bei Barrierefreiheit und Best Practices auf allen
-gemessenen Seiten. Die Aktionsseite liefert im Rich-Results-Test von Google 18 gültige Elemente.
+gemessenen Seiten. SEO 100 auf Aktionsseite und Filialen, gemessen mit kurz freigeschalteter Indexierung. Im
+Normalbetrieb ist die Demo auf noindex gestellt, weil Firma und Adressen erfunden sind. Die Aktionsseite liefert im
+Rich-Results-Test von Google 18 gültige Elemente.
 
 ## Arbeitsweise
 
-Entstanden mit Claude Code. Den Großteil des Codes hat der KI-Assistent geschrieben; Umfang, Prioritäten und
-Entscheidungen lagen bei mir, ebenso alle Konten und Zugangsdaten. Nichts galt als fertig, bevor es geprüft war:
-Typprüfung, Linter, Weiterleitungen per `curl`, Lighthouse und ein kompletter Probelauf von Migration und
-Datenimport gegen eine leere Datenbank.
+Entstanden mit Claude Code. Claude Code schrieb den gesamten Code; Umfang, Prioritäten und Entscheidungen lagen bei
+mir, ebenso alle Konten und Zugangsdaten. Nichts galt als fertig, bevor es geprüft war: Typprüfung, Linter,
+Weiterleitungen per `curl`, Lighthouse und ein kompletter Probelauf von Migration und Datenimport gegen eine leere
+Datenbank.
+
+## Links
+
+- Live-Demo: [wohnhaus-demo.lukas-klenner.de](https://wohnhaus-demo.lukas-klenner.de)

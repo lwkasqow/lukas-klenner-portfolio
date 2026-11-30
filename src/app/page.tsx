@@ -7,6 +7,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
+const linkClass = "text-accent underline underline-offset-4 hover:text-accent-strong";
+
 export default function HomePage() {
   const projects = getProjects();
 
@@ -16,7 +18,7 @@ export default function HomePage() {
     "@type": "Person",
     name: site.name,
     url: site.url,
-    jobTitle: site.role,
+    jobTitle: site.jobTitle,
   };
 
   return (
@@ -52,20 +54,53 @@ export default function HomePage() {
           ))}
         </div>
 
-        <h3 className="mt-12 text-lg font-semibold tracking-tight">Womit ich arbeite</h3>
-        <dl className="mt-5 grid gap-x-8 gap-y-6 sm:grid-cols-2">
-          {site.stack.map(({ group, items }) => (
-            <div key={group}>
-              <dt className="text-sm text-muted">{group}</dt>
-              <dd className="mt-2 flex flex-wrap gap-2">
-                {items.map((item) => (
-                  <span key={item} className="rounded-full border border-line bg-surface px-3 py-1 text-sm">
-                    {item}
-                  </span>
+        <h3 className="mt-14 text-lg font-semibold tracking-tight">Womit ich arbeite</h3>
+        <div className="mt-6 grid gap-10">
+          {site.stack.map((group) => (
+            <div key={group.title}>
+              <h4 className="font-medium">
+                {group.title}
+                {group.note && <span className="font-normal text-muted"> ({group.note})</span>}
+              </h4>
+              <ul className="mt-3 divide-y divide-line border-y border-line">
+                {group.rows.map((row) => (
+                  <li key={row.text} className="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]">
+                    {row.label && <span className="text-sm text-muted sm:text-base">{row.label}</span>}
+                    <span className={row.label ? undefined : "sm:col-span-2"}>{row.text}</span>
+                  </li>
                 ))}
-              </dd>
+              </ul>
             </div>
           ))}
+        </div>
+      </section>
+
+      <section id="kontakt" aria-labelledby="kontakt-titel" className="mt-24 scroll-mt-6">
+        <h2 id="kontakt-titel" className="text-2xl font-semibold tracking-tight">
+          Kontakt
+        </h2>
+        <div className="mt-5 space-y-2 text-lg leading-relaxed">
+          <p>
+            Am schnellsten erreichst du mich per E-Mail:{" "}
+            <a href={`mailto:${site.legal.email}`} className={linkClass}>
+              {site.legal.email}
+            </a>
+          </p>
+          <p>{site.contact.location}</p>
+        </div>
+        <dl className="mt-6 divide-y divide-line border-y border-line">
+          <div className="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]">
+            <dt className="text-sm text-muted sm:text-base">GitHub</dt>
+            <dd>
+              <a href={site.contact.github} className={linkClass}>
+                {site.contact.github.replace("https://", "")}
+              </a>
+            </dd>
+          </div>
+          <div className="grid gap-1 py-3 sm:grid-cols-[10rem_1fr]">
+            <dt className="text-sm text-muted sm:text-base">Lebenslauf</dt>
+            <dd>{site.contact.cv}</dd>
+          </div>
         </dl>
       </section>
     </>

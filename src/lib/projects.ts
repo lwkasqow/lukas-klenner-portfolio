@@ -15,13 +15,18 @@ export type Project = {
   slug: string;
   title: string;
   summary: string;
-  year: number;
+  /** Als Text, damit auch „seit 2026“ geht. */
+  year: string;
   role?: string;
   stack: string[];
+  /** Stichworte auf der Projektkarte; ohne Angabe die ersten vier Einträge aus `stack`. */
+  tags: string[];
   live?: string;
+  /** Kurzer Hinweis unter dem Live-Link, z. B. für wen die Seite gedacht ist. */
+  liveNote?: string;
   repo?: string;
-  cover: string;
-  coverAlt: string;
+  /** Titelbild ist optional. Ohne Bild zeigt die Karte eine schlichte Textfläche. */
+  cover?: { src: string; alt: string };
   order: number;
   draft: boolean;
   html: string;
@@ -34,7 +39,12 @@ export function getProjects(): Project[] {
   // Entwürfe (draft: true) erscheinen nur lokal mit `npm run dev`, nicht in der fertigen Seite.
   const visible = projects.filter((p) => !p.draft || process.env.NODE_ENV === "development");
 
-  return visible.sort((a, b) => a.order - b.order || b.year - a.year);
+  return visible.sort((a, b) => a.order - b.order || yearNumber(b) - yearNumber(a));
+}
+
+/** „seit 2026“ → 2026, für die Sortierung bei gleicher Reihenfolge. */
+function yearNumber(project: Project): number {
+  return Number(project.year.match(/\d{4}/)?.[0] ?? 0);
 }
 
 export function getProject(slug: string): Project | undefined {
@@ -52,23 +62,28 @@ function readProject(slug: string): Project {
   const data = (parseYaml(match[1]) ?? {}) as Record<string, unknown>;
   const field = new FieldReader(slug, data);
 
+  const stack = field.stringList("stack");
+  const coverSrc = field.optionalString("cover");
+
   const project: Project = {
     slug,
     title: field.string("title"),
     summary: field.string("summary"),
-    year: field.number("year"),
+    year: field.year("year"),
     role: field.optionalString("role"),
-    stack: field.stringList("stack"),
+    stack,
+    tags: field.optionalStringList("tags") ?? stack.slice(0, 4),
     live: field.optionalUrl("live"),
+    liveNote: field.optionalString("liveNote"),
     repo: field.optionalUrl("repo"),
-    cover: field.string("cover"),
-    coverAlt: field.string("coverAlt"),
+    // Mit Titelbild ist der Alternativtext Pflicht (Barrierefreiheit).
+    cover: coverSrc ? { src: coverSrc, alt: field.string("coverAlt") } : undefined,
     order: field.optionalNumber("order") ?? 100,
     draft: data.draft === true,
     html: markdown.parse(match[2]) as string,
   };
 
-  assertImageExists(slug, project.cover);
+  if (project.cover) assertImageExists(slug, project.cover.src);
   for (const src of imageSources(match[2])) assertImageExists(slug, src);
 
   return project;
@@ -105,10 +120,22 @@ class FieldReader {
     return this.data[key] == null ? undefined : this.number(key);
   }
 
+  /** Jahr als Zahl (2026) oder Text („seit 2026“); muss eine vierstellige Jahreszahl enthalten. */
+  year(key: string): string {
+    const value = this.data[key];
+    const text = typeof value === "number" ? String(value) : typeof value === "string" ? value.trim() : "";
+    if (!/\d{4}/.test(text)) this.fail(key, "Jahreszahl");
+    return text;
+  }
+
   stringList(key: string): string[] {
     const value = this.data[key];
     if (!Array.isArray(value) || !value.every((v) => typeof v === "string")) this.fail(key, "Liste");
     return value;
+  }
+
+  optionalStringList(key: string): string[] | undefined {
+    return this.data[key] == null ? undefined : this.stringList(key);
   }
 
   optionalUrl(key: string): string | undefined {
