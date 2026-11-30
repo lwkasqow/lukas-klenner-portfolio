@@ -18,8 +18,8 @@ export default function DatenschutzPage() {
       <p>
         Diese Website besteht aus fertigen Dateien (HTML, CSS, Bilder) ohne eigene Datenbank. Die Seite setzt keine
         Cookies, nutzt kein Tracking und keine Analysewerkzeuge und lädt keine Inhalte von fremden Servern. Auch
-        die Schrift wird von dieser Domain geladen. Personenbezogene Daten fallen nur an, wenn dein Browser die
-        Seite abruft (Hosting) und wenn du mir eine E-Mail schreibst.
+        die Schrift wird von dieser Domain geladen. Personenbezogene Daten fallen nur an, wenn Ihr Browser die
+        Seite abruft (Hosting) und wenn Sie mir eine E-Mail schreiben.
       </p>
 
       <h2>Verantwortlicher</h2>
@@ -38,7 +38,7 @@ export default function DatenschutzPage() {
       <h2>Hosting bei Vercel</h2>
       <p>
         Die Seite wird von Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA, ausgeliefert. Beim Aufruf
-        verarbeitet Vercel technisch notwendige Zugriffsdaten: deine IP-Adresse und daraus abgeleitete ungefähre
+        verarbeitet Vercel technisch notwendige Zugriffsdaten: Ihre IP-Adresse und daraus abgeleitete ungefähre
         Ortsangaben (Stadt, Land), Datum und Uhrzeit, die aufgerufene Adresse sowie Angaben zu Browser und
         Betriebssystem. Vercel nutzt diese Daten, um die Seite auszuliefern, den Dienst zu betreiben und Angriffe
         zu erkennen und abzuwehren.
@@ -59,24 +59,24 @@ export default function DatenschutzPage() {
 
       <h2>E-Mail</h2>
       <p>
-        Wenn du mir eine E-Mail schreibst, verarbeite ich deine Adresse und den Inhalt der Nachricht, um sie zu
+        Wenn Sie mir eine E-Mail schreiben, verarbeite ich Ihre Adresse und den Inhalt der Nachricht, um sie zu
         beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um ein mögliches Arbeits- oder
-        Vertragsverhältnis geht, sonst Art. 6 Abs. 1 lit. f DSGVO (Beantwortung deiner Anfrage).
+        Vertragsverhältnis geht, sonst Art. 6 Abs. 1 lit. f DSGVO (Beantwortung Ihrer Anfrage).
       </p>
       <p>
-        Die Adresse {site.legal.email} ist eine Weiterleitung: Deine E-Mail läuft über den Weiterleitungsdienst
+        Die Adresse {site.legal.email} ist eine Weiterleitung: Ihre E-Mail läuft über den Weiterleitungsdienst
         meines Domain-Anbieters Namecheap, Inc. (USA) in mein persönliches Postfach bei einem E-Mail-Anbieter. Ich
         lösche E-Mails, sobald die Sache erledigt ist und keine gesetzliche Aufbewahrungspflicht besteht.
       </p>
 
       <h2>Links auf andere Websites</h2>
       <p>
-        Die Seite verlinkt auf meine Projekte und auf mein Profil bei GitHub. Erst wenn du einen Link anklickst,
-        ruft dein Browser die andere Seite auf. Dort gilt deren Datenschutzerklärung.
+        Die Seite verlinkt auf meine Projekte und auf mein Profil bei GitHub. Erst wenn Sie einen Link anklicken,
+        ruft Ihr Browser die andere Seite auf. Dort gilt deren Datenschutzerklärung.
       </p>
 
-      <h2>Deine Rechte</h2>
-      <p>Du hast mir gegenüber das Recht auf</p>
+      <h2>Ihre Rechte</h2>
+      <p>Sie haben mir gegenüber das Recht auf</p>
       <ul>
         <li>Auskunft über die gespeicherten Daten (Art. 15 DSGVO),</li>
         <li>Berichtigung (Art. 16 DSGVO) und Löschung (Art. 17 DSGVO),</li>
@@ -84,12 +84,12 @@ export default function DatenschutzPage() {
         <li>Datenübertragbarkeit (Art. 20 DSGVO),</li>
         <li>
           Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO, aus Gründen, die sich aus
-          deiner besonderen Situation ergeben (Art. 21 DSGVO).
+          Ihrer besonderen Situation ergeben (Art. 21 DSGVO).
         </li>
       </ul>
       <p>
-        Dafür genügt eine E-Mail an die oben genannte Adresse. Außerdem kannst du dich bei einer
-        Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO), zum Beispiel bei der Behörde deines Wohnorts.
+        Dafür genügt eine E-Mail an die oben genannte Adresse. Außerdem können Sie sich bei einer
+        Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO), zum Beispiel bei der Behörde Ihres Wohnorts.
       </p>
       <p>Eine automatisierte Entscheidungsfindung oder Profilbildung findet nicht statt.</p>
 

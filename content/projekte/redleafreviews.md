@@ -6,7 +6,7 @@ role: Konzept, Umsetzung mit Claude Code, technische SEO und Betrieb
 stack: [WordPress, PHP, ACF, WPCode, Rank Math, Cloudflare Workers, JavaScript]
 tags: [WordPress, PHP, Cloudflare Workers, technische SEO]
 live: https://redleafreviews.com
-liveNote: Die Seite richtet sich an Erwachsene in Kanada. Von Deutschland aus siehst du die allgemeine kanadische Fassung.
+liveNote: Die Seite richtet sich an Erwachsene in Kanada. Von Deutschland aus sehen Sie die allgemeine kanadische Fassung.
 order: 2
 ---
 
@@ -68,4 +68,4 @@ die Seiten scannen.
 
 - Website: [redleafreviews.com](https://redleafreviews.com)
 
-Die Seite richtet sich an Erwachsene in Kanada. Von Deutschland aus siehst du die allgemeine kanadische Fassung.
+Die Seite richtet sich an Erwachsene in Kanada. Von Deutschland aus sehen Sie die allgemeine kanadische Fassung.

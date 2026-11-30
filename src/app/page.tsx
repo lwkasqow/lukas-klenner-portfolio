@@ -81,7 +81,7 @@ export default function HomePage() {
         </h2>
         <div className="mt-5 space-y-2 text-lg leading-relaxed">
           <p>
-            Am schnellsten erreichst du mich per E-Mail:{" "}
+            Am schnellsten erreichen Sie mich per E-Mail:{" "}
             <a href={`mailto:${site.legal.email}`} className={linkClass}>
               {site.legal.email}
             </a>

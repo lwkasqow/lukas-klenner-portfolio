@@ -1,6 +1,6 @@
 // Persönliche Angaben und Texte der Startseite an einer Stelle.
 // Projekte stehen nicht hier, sondern als Markdown-Dateien in content/projekte/.
-// Anrede auf der ganzen Seite: du.
+// Anrede auf der ganzen Seite: Sie.
 
 export const site = {
   name: "Lukas Klenner",

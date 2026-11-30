@@ -115,7 +115,7 @@ Fließtext in Markdown: **fett**, Listen, Links, `Code`.
 | `draft` | nein | `true` = nur lokal mit `npm run dev` sichtbar |
 
 Gliederung der Projektseiten: „Worum es geht“, „Was gebaut wurde“, „Entscheidungen“, „Ergebnis“, „Arbeitsweise“,
-„Links“. Anrede auf der ganzen Seite: du. Den Code schreibt Claude Code; Formulierungen wie „entwickelt“ nur mit
+„Links“. Anrede auf der ganzen Seite: Sie. Den Code schreibt Claude Code; Formulierungen wie „entwickelt“ nur mit
 diesem Zusammenhang.
 
 Ein Bild allein in einer Zeile wird zur Abbildung mit Bildunterschrift (Text in Anführungszeichen).
