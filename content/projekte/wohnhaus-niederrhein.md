@@ -43,10 +43,18 @@ veröffentlichen. Firma, Produkte und Preise sind ausgedacht, deshalb ist die Se
 
 ## Ergebnis
 
-Lighthouse mobil (PageSpeed Insights): 99–100 bei Performance, 100 bei Barrierefreiheit und Best Practices auf allen
-gemessenen Seiten. SEO 100 auf Aktionsseite und Filialen, gemessen mit kurz freigeschalteter Indexierung. Im
+Lighthouse mobil (PageSpeed Insights, 28.11.2026): 99–100 bei Performance, 100 bei Barrierefreiheit und Best Practices
+auf allen gemessenen Seiten. SEO 100 auf Aktionsseite und Filialen, gemessen mit kurz freigeschalteter Indexierung. Im
 Normalbetrieb ist die Demo auf noindex gestellt, weil Firma und Adressen erfunden sind. Die Aktionsseite liefert im
 Rich-Results-Test von Google 18 gültige Elemente.
+
+Erneute Messung der Aktionsseite mit PageSpeed Insights am 01.12.2026, ebenfalls mit kurz freigeschalteter
+Indexierung: mobil 98 / 100 / 100 / 100, Computer 100 / 100 / 100 / 100 (Leistung, Barrierefreiheit, Best Practices,
+SEO).
+
+![PageSpeed Insights für die Aktionsseite der Demo, Ansicht „Mobil“, Bericht vom 01.12.2026: Leistung 98, Barrierefreiheit 100, Best Practices 100, SEO 100](/projekte/wohnhaus-niederrhein/pagespeed-mobil.webp "PageSpeed Insights, Ansicht „Mobil“, 01.12.2026.")
+
+![PageSpeed Insights für die Aktionsseite der Demo, Ansicht „Computer“, Bericht vom 01.12.2026: Leistung, Barrierefreiheit, Best Practices und SEO jeweils 100](/projekte/wohnhaus-niederrhein/pagespeed-desktop.webp "PageSpeed Insights, Ansicht „Computer“, derselbe Bericht.")
 
 ## Arbeitsweise
 
