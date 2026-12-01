@@ -49,9 +49,11 @@ Im Portfolio eine vierte Projektseite über dieses Portfolio selbst anlegen, als
    ab und nennt Datei und Feld. Danach das Feld ergänzen.
 2. `npm run lint`, `npm run typecheck` und `npm run build` laufen ohne Fehler.
 3. `npm run dev` starten und Startseite und `/projekte/portfolio` zeigen.
-4. **Lighthouse mobil:** Für die Messung `draft` lokal kurz auf `false` setzen, `npm run build`, `npm start`,
-   dann `npx lighthouse http://localhost:3000/projekte/portfolio --quiet --chrome-flags="--headless=new"`.
+4. **Lighthouse mobil:** Für die Messung `draft` lokal kurz auf `false` setzen, `npm run build`, dann den Export
+   auf Port 3001 ausliefern (`npm start -- -l 3001`; Port 3000 belegt der Entwicklungsserver aus Schritt 3) und
+   `npx lighthouse http://localhost:3001/projekte/portfolio --quiet --chrome-flags="--headless=new"`.
    Ziel: mindestens 95 in allen vier Kategorien. Danach wieder `draft: true`.
+5. Alle Server beenden, die du gestartet hast. Der Ordner `out/` darf liegen bleiben; er ist von Git ausgeschlossen.
 
 ## Fertig, wenn
 
