@@ -140,6 +140,7 @@ Alles außer den Projekten steht in [`src/site.config.ts`](src/site.config.ts): 
 content/projekte/          Ein Projekt = eine Markdown-Datei
 public/projekte/<projekt>/ Bilder der Projekte (WebP, von npm run bild erzeugt)
 scripts/bild.mjs           Screenshot → zwei WebP-Größen im Format 16:10
+docs/                      Beispiel-Briefing, mit dem Claude Code eine Aufgabe übergeben wird
 src/
 ├── site.config.ts         Persönliche Angaben und Texte der Startseite
 ├── app/
