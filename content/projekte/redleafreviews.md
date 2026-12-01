@@ -72,6 +72,11 @@ Die Seite läuft stabil im Live-Betrieb. Neue Provinzregeln oder Anbieter pflege
 den Datenfeldern statt auf jeder Seite. Die Seite ist noch jung, Reichweite baut sie gerade erst auf. Hier geht es um
 die Technik dahinter.
 
+PageSpeed Insights, Desktop, Startseite (01.12.2026): Leistung 100, Barrierefreiheit 97, Best Practices 100, SEO 100.
+Mobil liegen die Werte niedriger, vor allem bei der Leistung.
+
+![PageSpeed Insights für redleafreviews.com, Ansicht „Computer“, Bericht vom 01.12.2026: Leistung 100, Barrierefreiheit 97, Best Practices 100, SEO 100](/projekte/redleafreviews/pagespeed-desktop.webp "PageSpeed Insights am 01.12.2026, Ansicht „Computer“. Die Leistung schwankt je nach Lauf zwischen 97 und 100.")
+
 ## Arbeitsweise
 
 Den Code für Worker, Plugin und Shortcodes hat Claude geschrieben. Konzept, Regeln, Entscheidungen und jede Übernahme
