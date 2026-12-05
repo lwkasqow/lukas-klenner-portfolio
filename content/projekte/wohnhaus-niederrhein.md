@@ -31,9 +31,11 @@ veröffentlichen. Firma, Produkte und Preise sind ausgedacht, deshalb ist die Se
 
 ## Entscheidungen
 
-- **Aktionsseiten aus dem Cache.** Auf dem Server brauchte die Aktionsseite 300–750 ms pro Aufruf. Jetzt wird sie
-  einmal gerendert und dann aus dem Cache ausgeliefert. Ein Hook im CMS leert den Cache, sobald sich eine Aktion,
-  ein Angebot oder eine Filiale ändert.
+- **Aktionsseite ohne Seiten-Cache.** Zuerst kam die Aktionsseite per ISR aus dem Cache. Nach einer Pause bekommt
+  der erste Besucher dabei noch die alte Fassung: Eine gerade beendete Aktion erschien als laufend, mit Preisen in den
+  strukturierten Daten und ohne noindex. Jetzt wird die Seite bei jedem Aufruf neu gerendert. Das kostet Zeit bis zum
+  ersten Byte, 0,26 s statt 0,12–0,15 s (Median aus 20 Abrufen von außen); Lighthouse mobil bleibt bei Performance 99,
+  der LCP steigt von 1,9 auf 2,0 s. Lieber 0,13 s langsamer als falsche Preise und ein falscher Status.
 - **Migrationen statt automatischem Schema-Abgleich in Produktion.** Lokal passt Payload die Datenbank selbst an.
   Auf dem Server laufen beim Start nur Migrationen. Vorher wurde lokal geprüft, dass sie dasselbe Schema anlegen.
 - **Servergröße gemessen statt geschätzt.** Der Build bricht mit 2 GB Arbeitsspeicher ab und läuft mit 3 GB durch.
@@ -59,9 +61,16 @@ SEO).
 ## Arbeitsweise
 
 Entstanden mit Claude Code. Claude Code schrieb den gesamten Code; Umfang, Prioritäten und Entscheidungen lagen bei
-mir, ebenso alle Konten und Zugangsdaten. Nichts galt als fertig, bevor es geprüft war: Typprüfung, Linter,
-Weiterleitungen per `curl`, Lighthouse und ein kompletter Probelauf von Migration und Datenimport gegen eine leere
-Datenbank.
+mir, ebenso alle Konten und Zugangsdaten.
+
+Geprüft wurde zuerst von Hand: Typprüfung, Linter, Weiterleitungen per `curl`, Lighthouse und ein Probelauf von
+Migration und Datenimport gegen eine leere Datenbank. Das reichte nicht. Am 04.12.2026 fand eine unabhängige blinde
+Prüfung durch einen frischen KI-Agenten ohne Vorwissen drei Dinge, die diese Prüfungen übersehen hatten: Angebote
+unveröffentlichter Aktionen waren über die API öffentlich lesbar, die Aktionsseite war veraltet, und es fehlten Tests.
+
+Behoben ist das mit 42 Unit-, 3 Integrations- und 27 E2E-Tests. Eine GitHub-CI prüft bei jedem Push Lint, Typen,
+Unit- und Integrationstests. Befunde und Behebung stehen in
+[docs/pruefung.md](https://github.com/lwkasqow/artdesign-demo/blob/main/docs/pruefung.md).
 
 ## Links
 
