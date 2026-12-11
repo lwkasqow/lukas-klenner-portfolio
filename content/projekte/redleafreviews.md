@@ -1,6 +1,6 @@
 ---
 title: redleafreviews.com
-summary: Eigene WordPress-Seite im Live-Betrieb. Ein Cloudflare Worker liefert jeder kanadischen Provinz die Inhalte aus, die dort erlaubt sind. Toplisten und Rechner kommen aus eigenen Shortcodes und Datenfeldern. Ein eigenes Plugin lässt einen KI-Assistenten Entwürfe anlegen, veröffentlichen kann nur ich.
+summary: Eigene WordPress-Seite im Live-Betrieb. Ein Cloudflare Worker liefert jeder kanadischen Provinz die Inhalte aus, die dort erlaubt sind. Toplisten und Rechner kommen aus eigenen Shortcodes und Datenfeldern. Ein eigenes Plugin lässt einen KI-Assistenten Entwürfe anlegen, veröffentlichen kann nur ich. Dazu zwei offene Datenberichte mit Quellen und CSV-Download.
 year: seit 2026
 role: Konzept, Umsetzung mit Claude Code, technische SEO und Betrieb
 stack: [WordPress, PHP, ACF, WPCode, Rank Math, Cloudflare Workers, JavaScript]
@@ -24,6 +24,23 @@ Den Markt habe ich mir bewusst ausgesucht. Casino-Vergleiche gehören zu den hä
 Affiliate-Marketing, mit starker Konkurrenz, strengen Regeln und Provinzen, die jeweils anders regulieren. Genau
 solche Aufgaben reizen mich.
 
+## Offene Datenberichte
+
+Zwei Berichte, bei denen jede Zahl eine Quelle hat. Die Daten stehen als CSV zum Download bereit und dürfen unter
+CC BY 4.0 weiterverwendet werden.
+
+<div class="report">
+<h3><a href="https://redleafreviews.com/alberta-igaming-market-tracker/">Alberta iGaming Market Tracker</a></h3>
+<p>Verfolgt das offizielle Register der lizenzierten Online-Glücksspielseiten in Alberta seit dem Marktstart am 13. Juli 2026: von 22 auf 52 Seiten (Stand 10. Dezember 2026), in 13 datierten Messungen. Jede Zahl nennt ihre Quelle, Lücken in den Daten benennt der Bericht selbst. Aktualisierung monatlich.</p>
+<p class="report-meta">CSV-Download · CC BY 4.0 · Stand 10.12.2026</p>
+</div>
+
+<div class="report">
+<h3><a href="https://redleafreviews.com/interac-casino-withdrawal-times/">Interac Payout Terms Report</a></h3>
+<p>Wertet aus, was 19 Anbieter selbst zu Auszahlungen per Interac veröffentlichen. 11 von 19 nennen keine Zeitangabe für den Interac-Teil, 7 von 19 schließen eine Bearbeitung am Wochenende aus. Grundlage sind Geschäftsbedingungen, Zahlungsseiten und Hilfeartikel, geprüft gegen die Lizenzregister. Aktualisierung vierteljährlich.</p>
+<p class="report-meta">CSV-Download · CC BY 4.0 · gelesen 29.10., erneut geprüft 10.12.2026</p>
+</div>
+
 ## Was gebaut wurde
 
 - **Geo-Weiche mit Cloudflare Workers.** Der Worker erkennt die Provinz und entfernt aus dem HTML alle Blöcke, die
@@ -46,8 +63,6 @@ solche Aufgaben reizen mich.
   verfolge ich fast täglich.
 - **Belegbare Angaben.** Lizenzen und Auszahlungsbedingungen der Anbieter prüfe ich gegen deren eigene Bedingungen
   und die offiziellen Register. Was sich nicht belegen lässt, steht nicht auf der Seite.
-- **Datenseite.** Für einen vierteljährlichen Bericht zu Auszahlungsbedingungen habe ich die Bedingungen von
-  19 Anbietern einzeln geprüft und als Tabelle sowie als CSV unter CC BY 4.0 veröffentlicht.
 
 ![Vergleichstabelle mit Spalten für Lizenz, Bearbeitungszeit, Wochenenden, Überweisungsdauer, Mindestbetrag, Limits und Quelle; darüber die Sprungnavigation](/projekte/redleafreviews/tabelle.webp "Die Vergleichstabelle kommt aus ACF-Feldern, die Sprungnavigation darüber aus einem eigenen Shortcode. Casino- und Betreibernamen sind hier unkenntlich gemacht.")
 

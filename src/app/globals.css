@@ -120,3 +120,21 @@ body {
   font-size: 0.875rem;
   color: var(--muted);
 }
+
+/* Karte für einen verlinkten Bericht. Im Markdown als HTML geschrieben, weil Markdown keine Klassen kennt:
+   <div class="report"><h3><a href="…">Titel</a></h3><p>Text</p><p class="report-meta">Kleingedrucktes</p></div> */
+.prose .report {
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  padding: 1.25rem 1.5rem;
+}
+.prose .report h3 {
+  margin-top: 0;
+}
+.prose .report > * + * {
+  margin-top: 0.6em;
+}
+.prose .report-meta {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
